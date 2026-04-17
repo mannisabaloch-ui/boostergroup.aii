@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Application | BOOSTERS GROUP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-arrow-left" style="color: var(--accent-gold); font-size: 1rem; margin-right: 0.5rem;"></i>
+        <img src="./assets/logo.jpg" alt="Boosters Group Logo">
+      </a>
+    </div>
+  </header>
+
+  <div class="app-header">
+    <div class="container fade-in">
+      <h1>Premium Candidate <span class="text-gold">Application</span></h1>
+      <p>Please provide your details and upload your professional CV.</p>
+    </div>
+  </div>
+
+  <section class="app-content">
+    <div class="container">
+      <div class="app-form-container fade-in">
+        <form id="jobApplicationForm">
+          <div class="form-group">
+            <label for="jobCategory">Job Category</label>
+            <select id="jobCategory" name="category" class="form-control" style="background: rgba(255,255,255,0.05); color: var(--accent-gold); font-weight: bold; text-transform: capitalize;" required>
+              <option value="" disabled selected>Select a Category...</option>
+              <option value="white-collar">White Collar</option>
+              <option value="driver">Driver</option>
+              <option value="restaurant">Restaurant</option>
+              <option value="labour">Labour</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="specificRole">Specific Role</label>
+            <select id="specificRole" name="role" class="form-control" required>
+              <option value="" disabled selected>Select a role...</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="appName">Full Name</label>
+            <input type="text" id="appName" name="name" class="form-control" required>
+          </div>
+          <div class="form-group">
+            <label for="appEmail">Email Address</label>
+            <input type="email" id="appEmail" name="email" class="form-control" required>
+          </div>
+          <div class="form-group">
+            <label for="appExp">Years of Experience</label>
+            <select id="appExp" name="experience" class="form-control" required>
+              <option value="" disabled selected>Select Experience Level</option>
+              <option value="1-3">1 - 3 Years</option>
+              <option value="3-5">3 - 5 Years</option>
+              <option value="5-10">5 - 10 Years</option>
+              <option value="10+">10+ Years</option>
+            </select>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 2rem;">
+            <label for="appCV">Upload Latest CV (PDF)</label>
+            <input type="file" id="appCV" name="cv" class="form-control" accept=".pdf" style="padding: 0.5rem;" required>
+          </div>
+          
+          <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.1rem; padding: 1rem;">Submit Application</button>
+          <div id="jobFormSuccess" class="form-submit-msg">Application Successfully Submitted! Our talent acquisition team will review your profile.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer style="margin-top: 5rem;">
+    <div class="container">
+      <div class="footer-bottom" style="border: none; padding-top: 0;">
+        &copy; 2026 Boosters Group. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="./main.js"></script>
+</body>
+</html>

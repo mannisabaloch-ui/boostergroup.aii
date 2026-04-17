@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BOOSTERS GROUP | Premium Recruitment & Visa Assistance</title>
+  <meta name="description" content="UAE-based premium recruitment and visa assistance company. Elevate your career and business with Boosters Group.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <img src="./assets/logo.jpg" alt="Boosters Group Logo">
+      </a>
+      <ul class="nav-links">
+        <li><a href="#jobs">Job Categories</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn btn-outline" style="padding: 0.5rem 1.5rem;">Contact Us</a>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="container hero-content">
+      <div class="hero-text fade-in">
+        <h1>Elevate Your Future with <span class="text-gold">Boosters Group</span></h1>
+        <p>Premium recruitment and top-tier visa assistance tailored for perfection. We connect ambition with exceptional opportunities in the UAE.</p>
+        <a href="#jobs" class="btn btn-primary">Find Your Role</a>
+      </div>
+      
+      <div class="hero-form fade-in" style="transition-delay: 0.2s">
+        <h3>Request Visa Assistance</h3>
+        <p style="color: var(--text-secondary); margin-bottom: 1.5rem; font-size: 0.9rem;">Submit your details and our consultants will reach out.</p>
+        <form id="visaForm">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" class="form-control" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" class="form-control" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" class="form-control" required>
+          </div>
+          <div class="form-group">
+            <label for="visaType">Visa Type Required</label>
+            <select id="visaType" name="visaType" class="form-control" required>
+              <option value="" disabled selected>Select Visa Type</option>
+              <option value="visit">Visit Visa</option>
+              <option value="cancel">Cancel Visa</option>
+              <option value="own">Own Visa</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Request</button>
+          <div id="visaFormSuccess" class="form-submit-msg">Thank you! Your request has been received. We will contact you shortly.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats" id="stats">
+    <div class="container stats-grid">
+      <div class="stat-item fade-in">
+        <h3 class="counter" data-target="500">0</h3>
+        <p>Visas Processed</p>
+      </div>
+      <div class="stat-item fade-in" style="transition-delay: 0.1s">
+        <h3 class="counter" data-target="150">0</h3>
+        <p>Partner Companies</p>
+      </div>
+      <div class="stat-item fade-in" style="transition-delay: 0.2s">
+        <h3 class="counter" data-target="1200">0</h3>
+        <p>Candidates Placed</p>
+      </div>
+      <div class="stat-item fade-in" style="transition-delay: 0.3s">
+        <h3 class="counter" data-target="99">0</h3>
+        <p>Success Rate (%)</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="jobs" id="jobs">
+    <div class="container">
+      <div class="section-header fade-in">
+        <h2>Premium Job <span class="text-gold">Categories</span></h2>
+        <p>Discover high-end roles in top firms across the UAE. Select a category below to apply directly.</p>
+      </div>
+      <div class="jobs-grid">
+        <a href="job-application.html?category=white-collar" class="job-card fade-in" style="text-decoration: none; color: inherit;">
+          <i class="fa-solid fa-building-user"></i>
+          <h3>White Collar</h3>
+          <p>Office Administrators, Accountants, Engineers & More.</p>
+          <span class="text-gold">Apply Now &rarr;</span>
+        </a>
+        <a href="job-application.html?category=driver" class="job-card fade-in" style="text-decoration: none; color: inherit; transition-delay: 0.1s">
+          <i class="fa-solid fa-truck"></i>
+          <h3>Driver</h3>
+          <p>Light/Heavy Vehicles, Delivery, and Equipment Operators.</p>
+          <span class="text-gold">Apply Now &rarr;</span>
+        </a>
+        <a href="job-application.html?category=restaurant" class="job-card fade-in" style="text-decoration: none; color: inherit; transition-delay: 0.2s">
+          <i class="fa-solid fa-utensils"></i>
+          <h3>Restaurant</h3>
+          <p>Chefs, Baristas, Service Staff and Management.</p>
+          <span class="text-gold">Apply Now &rarr;</span>
+        </a>
+        <a href="job-application.html?category=labour" class="job-card fade-in" style="text-decoration: none; color: inherit; transition-delay: 0.3s">
+          <i class="fa-solid fa-helmet-safety"></i>
+          <h3>Labour</h3>
+          <p>Construction, Factory, Cleaning and Maintenance Helpers.</p>
+          <span class="text-gold">Apply Now &rarr;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header fade-in">
+        <h2>Client <span class="text-gold">Testimonials</span></h2>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card fade-in">
+          <p class="review-text">"Boosters Group completely transformed our executive search. Their premium selection process is unmatched in Dubai."</p>
+          <div class="review-author">
+            <img src="https://i.pravatar.cc/150?img=33" alt="Client 1">
+            <div class="author-info">
+              <h4>Sarah Al Maktoum</h4>
+              <span>CEO, Gulf Tech Ventures</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card fade-in" style="transition-delay: 0.2s">
+          <p class="review-text">"Seamless golden visa processing. The level of professionalism and luxury treatment from their consultants is spectacular."</p>
+          <div class="review-author">
+            <img src="https://i.pravatar.cc/150?img=11" alt="Client 2">
+            <div class="author-info">
+              <h4>James Harrington</h4>
+              <span>Managing Partner</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="section-header fade-in">
+        <h2>Frequently Asked <span class="text-gold">Questions</span></h2>
+      </div>
+      <div class="faq-list fade-in">
+        <div class="faq-item">
+          <div class="faq-question">What is the typical timeframe for a Golden Visa?<span class="faq-icon"></span></div>
+          <div class="faq-answer"><p style="padding-top:1rem;">The process typically takes 1-3 weeks once all documentation is properly submitted via our VIP service.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">Do you assist with candidate relocation?<span class="faq-icon"></span></div>
+          <div class="faq-answer"><p style="padding-top:1rem;">Yes, we offer complete concierge relocation services for executive placements including housing and schooling assistance.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">What industries do you recruit for?<span class="faq-icon"></span></div>
+          <div class="faq-answer"><p style="padding-top:1rem;">We specialize in Technology, Finance, Healthcare, and Executive Leadership across all sectors.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-section" id="contact" style="background: var(--bg-primary);">
+    <div class="container">
+      <div class="section-header fade-in">
+        <h2>Get In <span class="text-gold">Touch</span></h2>
+        <p>Send us a message and our premium consultants will get back to you shortly.</p>
+      </div>
+      <div class="contact-form-container fade-in">
+        <form id="contactForm">
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 1.5rem;">
+            <div class="form-group" style="margin-bottom: 0;">
+              <label for="contactName">Full Name</label>
+              <input type="text" id="contactName" name="name" class="form-control" required>
+            </div>
+            <div class="form-group" style="margin-bottom: 0;">
+              <label for="contactEmail">Email Address</label>
+              <input type="email" id="contactEmail" name="email" class="form-control" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="contactService">Service of Interest</label>
+            <select id="contactService" name="service" class="form-control" required>
+              <option value="" disabled selected>Select a Service</option>
+              <option value="visa">Visa Processing</option>
+              <option value="recruitment">Recruitment / Hiring</option>
+              <option value="job">Applying for a Job</option>
+              <option value="other">Other Inquiry</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="contactMessage">Your Message</label>
+            <textarea id="contactMessage" name="message" class="form-control" rows="5" style="resize: vertical; background: rgba(0,0,0,0.5); border: 1px solid rgba(255,255,255,0.1); color: var(--text-primary); border-radius: 4px; padding: 0.8rem 1rem;" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.1rem; padding: 1rem;">Send Message</button>
+          <div id="contactFormSuccess" class="form-submit-msg">Thank you! Your message has been sent successfully.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="logo" style="margin-bottom: 1.5rem;">
+            <img src="./assets/logo.jpg" alt="Boosters Group Logo">
+          </a>
+          <p>Elevating careers and business operations in the UAE with exceptional talent and pristine visa services.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="#home">Home</a>
+          <a href="#services">Services</a>
+          <a href="#jobs">Job Categories</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <p><i class="fa-solid fa-envelope text-gold"></i> platinum@boostersgroup.ae</p>
+          <p><i class="fa-solid fa-phone text-gold"></i> +971 4 123 4567</p>
+          <p><i class="fa-solid fa-location-dot text-gold"></i> Level 42, Emirates Towers, Dubai</p>
+        </div>
+        <div class="footer-col" style="text-align: right;">
+          <h4>Ready to start?</h4>
+          <p>Call us directly for immediate support.</p>
+          <a href="tel:+97141234567" class="btn btn-primary" style="margin-top: 1rem;"><i class="fa-solid fa-phone"></i> Call Now</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 Boosters Group. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="./main.js"></script>
+</body>
+</html>
